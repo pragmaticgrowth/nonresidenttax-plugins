@@ -61,7 +61,8 @@ a code in the chat.
 
 - They do not show documents, messages from the team, tax deadlines for a
   specific return, prices or amounts due. `list_my_next_actions` names the
-  steps for federal tax filings, state filings and bookkeeping only; other
+  steps for federal tax filings, state filings, bookkeeping and a Form 8832
+  election (sign it, or choose a new start date) only; other
   steps (company formation and SS-4 signing, a registered agent change, an
   EIN name correction, closing a company, onboarding, mail) are not in it yet.
   For those, and to upload or pay, send the customer to their dashboard at
