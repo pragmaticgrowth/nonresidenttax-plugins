@@ -1,8 +1,8 @@
 {
   "name": "nonresident-tax",
   "displayName": "Nonresident Tax",
-  "version": "1.2.1",
-  "description": "US company formation and tax compliance for non-resident founders: look up Nonresident Tax services and their published prices, search the guides, and, once you sign in, check your own orders and active services. Read-only.",
+  "version": "1.4.1",
+  "description": "US company formation and tax compliance for non-resident founders: look up Nonresident Tax services and their published prices, search the guides, and, once you sign in, check your own orders and active services. With your permission, Claude can also read the rest of your account and ask to save details you could change in the app yourself; each change waits for your approval in the app. It never pays, signs or submits a filing for you.",
   "author": {
     "name": "Nonresident Tax",
     "email": "support@nonresident.tax",
