@@ -10,10 +10,9 @@ permission, some of them also save details the customer could change in the
 app themselves. No tool pays, signs, submits a filing, uploads a file or takes
 a full tax ID number.
 
-**Changes wait for the customer's approval.** Every change waits for the
-customer's approval in their Nonresident Tax app, except switching the company
-the app shows, turning emails off and joining the tax year waitlist. Never say
-a change is done until `list_pending_approvals` shows it approved.
+Switching companies, turning emails off and joining the tax year waitlist
+take effect immediately on success. For other changes, wait until
+`list_pending_approvals` shows approval before saying the change is done.
 
 ## Skills for each product
 
@@ -41,12 +40,10 @@ The account tools and change tools are available when the customer allows
 them. If the connector does not list them, use the three signed-in tools and
 send the customer to their dashboard for the rest.
 
-If a call fails with an authorization error, or the connector is not
-connected, tell the customer:
-
-> Open this plugin's Connectors tab, choose Nonresident Tax, and sign in with
-> your Nonresident Tax customer account. The sign-in page is on
-> app.nonresident.tax and asks you to approve Claude.
+If disconnected or a call returns 401, stop all account calls until the
+customer signs in. Ask them to open Connectors, choose Nonresident Tax and
+sign in. They can use Continue with Claude when offered or their usual login.
+Ask them to check the email and permissions before approving access.
 
 If a call answers 403 and names the permission it needs (`account:read` or
 `account:write`), tell the customer which one: "See your account" or "Make
@@ -80,7 +77,7 @@ they approved it. Never ask for their password or a code in the chat.
    Its bookkeeping steps are the same questions and connections
    `get_services_summary` counts, so the two always agree. If the call answers
    that next steps are temporarily unavailable, say so and suggest trying again
-   in a few minutes or opening `https://app.nonresident.tax`.
+   in a few minutes or opening their Nonresident Tax dashboard.
 5. `list_my_next_actions` names the steps for federal tax filings, state
    filings, bookkeeping and a Form 8832 election only. Other steps (company
    formation and SS-4 signing, a registered agent change, an EIN name
@@ -162,7 +159,7 @@ build or change a link yourself.
 - `activePayments` lists internal price ids. Do not read them out; say "your
   dashboard's billing page lists every payment".
 - If the records look wrong or a status has not moved for a long time, suggest
-  the chat in the dashboard or `support@nonresident.tax`. Do not guess a
+  the chat in the dashboard or the support contact in the plugin README. Do not guess a
   reason or promise a date.
 
 ## Rules

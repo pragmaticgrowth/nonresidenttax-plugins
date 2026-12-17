@@ -10,8 +10,9 @@ This plugin lets Claude answer questions about those services from the
 company's own published pages, find the right guide, and, after you sign in,
 tell you where your own orders stand. With your permission, Claude can also
 read the rest of your account and ask to save details you could change in
-the app yourself, such as a mailing address. Each change waits until you
-approve it in your Nonresident Tax app. It works in claude.ai, the Claude
+the app yourself, such as a mailing address. Switching companies, turning off
+emails and joining the tax year waitlist take effect immediately. You approve
+other changes in the Nonresident Tax app. The plugin works in claude.ai, the Claude
 desktop and mobile apps, Cowork and Claude Code.
 
 ## What it does
@@ -100,18 +101,21 @@ No tool pays, signs, submits a filing, uploads a file or takes a full tax ID
 number (SSN, ITIN, foreign tax ID or passport number). For those steps,
 Claude gives you a link to the right screen in your dashboard.
 
-Every change waits for your approval, except switching the company your app
-shows, turning emails off and joining the tax year waitlist. When Claude asks
-for a change, nothing changes yet: we email you a link, and you approve or
+For changes that require approval, we email you a link. You approve or
 reject it in your app, signed in, under **Settings › Connected apps**. A
 change you do not approve expires after 24 hours. Claude cannot approve a
 change for you, and it can check whether one went through with
 `list_pending_approvals`.
 
 To sign in, open the plugin's **Connectors** tab, choose **Nonresident Tax**,
-and sign in with your Nonresident Tax customer account. Sign-in happens on
-`https://app.nonresident.tax`, which asks you to approve Claude by name. The
-consent screen lists each permission Claude asks for, and you can approve
+then sign in to Nonresident Tax. If you see **Continue with Claude**, you
+can use your Claude account to sign in or create a customer account. If asked
+to verify your email, sign in with the same address you use for Claude.
+You can also use your usual Nonresident Tax login.
+
+Before allowing access, check your account, the requesting app and the
+destination on `https://app.nonresident.tax`. The consent screen lists
+each permission Claude asks for, and you can approve
 "See your account" without "Make changes". You can disconnect Claude at any
 time in your dashboard under **Settings › Connected apps**, or by
 disconnecting the connector.
@@ -121,8 +125,9 @@ disconnecting the connector.
 - The plugin contains no code, hooks or scripts. It is Markdown instructions
   for Claude, the connector address above, and the listing icon.
 - Claude sends tool calls only to `https://nonresident.tax/mcp`. Sign-in uses
-  standard OAuth with PKCE on `https://app.nonresident.tax`. Claude sends
-  nothing to any other service.
+  OAuth with PKCE on `https://app.nonresident.tax`. If you choose **Continue
+  with Claude**, Claude confirms your identity and shares your email address
+  with Nonresident Tax. You still choose which account permissions to grant.
 - What Claude sees: only your own records, and only what the permissions you
   approved allow. Tax ID numbers show their last four digits only. Claude
   sees the names and dates of your documents and mail, never the files.

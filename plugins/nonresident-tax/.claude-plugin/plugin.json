@@ -1,14 +1,15 @@
 {
   "name": "nonresident-tax",
   "displayName": "Nonresident Tax",
-  "version": "1.4.1",
-  "description": "US company formation and tax compliance for non-resident founders: look up Nonresident Tax services and their published prices, search the guides, and, once you sign in, check your own orders and active services. With your permission, Claude can also read the rest of your account and ask to save details you could change in the app yourself; each change waits for your approval in the app. It never pays, signs or submits a filing for you.",
+  "version": "1.5.0",
+  "description": "Find US company formation and tax services for non-resident founders, check published prices and search guides. Sign in to check orders and plans. With permission, Claude can read your account and request changes. Switching companies, turning off emails and joining the tax year waitlist take effect immediately. Other changes need approval in your app. Claude never pays, signs or submits a filing.",
   "author": {
     "name": "Nonresident Tax",
     "email": "support@nonresident.tax",
     "url": "https://nonresident.tax"
   },
   "homepage": "https://nonresident.tax",
+  "privacyPolicyUrl": "https://nonresident.tax/privacy-policy/",
   "repository": "https://github.com/pragmaticgrowth/nonresidenttax-plugins",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [

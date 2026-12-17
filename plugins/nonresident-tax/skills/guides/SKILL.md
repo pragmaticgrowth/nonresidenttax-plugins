@@ -17,11 +17,8 @@ the guide you used.
    descriptions, so prefer single concrete terms over full sentences.
 2. Choose the one to three guides whose titles fit best. If nothing matches,
    call `search_guides` with an empty query to see every guide, then choose.
-3. If you have a web fetch tool, read the chosen guide's markdown version:
-   drop the trailing slash and add `.md` (for example
-   `https://nonresident.tax/blog/ein-without-ssn/` becomes
-   `https://nonresident.tax/blog/ein-without-ssn.md`), or open the URL
-   itself. Answer from what the guide says.
+3. If you have a web fetch tool, read the selected guide at the link
+   returned by `search_guides`. Answer from what the guide says.
 4. Without a fetch tool, answer briefly from the guide's description and give
    the link for the details. Do not invent what the guide says.
 5. End with the guide links. If the question is really "how much" or "can you

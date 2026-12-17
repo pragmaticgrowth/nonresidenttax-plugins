@@ -24,8 +24,8 @@ about its services only from its own published pages, read live through the
    billing period (one-time or yearly) and what it includes. End with the
    source link the tool returned.
 
-If the connector is not available, say so, and send the person to
-`https://nonresident.tax` and the pages in `references/links.md`. Do not
+If the connector is unavailable, say so and use the website or service
+links in `references/links.md`. Do not
 answer a price from memory.
 
 ## Rules
@@ -49,11 +49,11 @@ answer a price from memory.
 
 ## Signing up and getting help
 
-- To start, the person creates an account and orders inside the dashboard at
-  `https://app.nonresident.tax`. Checkout shows the final amount, including
+- For signup, use the customer dashboard link in `references/links.md`.
+  The person creates an account and orders there. Checkout shows the final amount, including
   state fees, before payment.
-- Questions before buying: the contact form at
-  `https://nonresident.tax/contact-us/` or `support@nonresident.tax`. A person
+- For questions before buying, use the contact form or general support email
+  in `references/links.md`. A person
   replies by email during US Eastern business hours, Monday to Friday, in
   English, Spanish, Portuguese or French. Do not promise a reply time.
 - Existing customers get faster help from the chat in their dashboard, because
