@@ -27,15 +27,13 @@ could change in the app themselves.
   country, and the state for a US address), or with its `addressId` changes
   only the parts given.
 - `update_company_member`: changes a member's name, email, phone or home
-  address. It never takes a tax ID number: the customer enters that in the
+  address. Include the full address when replacing it. It never takes a tax ID number: the customer enters that in the
   app (`get_app_link`, enter_member_tax_id).
 - `save_state_filing_details`: saves the issued shares, gross assets,
   directors and officers a Delaware corporation's state filing waits on. The
   team then checks the amount, and the customer pays in the app.
-- `save_entity_election_details`: saves the answers a Form 8832 election
-  waits on: an effective date the page offers, a contact phone, the signing
-  member and whether the company made an election before. Paying and
-  signing happen in the app.
+- The customer enters Form 8832 answers in the app. Use `get_app_link`
+  with `pay_tax_classification` to open the election page.
 - Use English (Latin) letters only. Change only what the customer asked for.
 
 ## In the app

@@ -89,7 +89,6 @@ Claude uses the signed-in tools only.
 | `answer_bookkeeping_question`       | Make changes     | Answers one open bookkeeping question with one of the options it offers                         |
 | `add_contractor`                    | Make changes     | Adds a contractor to your books (it sends them nothing)                                         |
 | `save_state_filing_details`         | Make changes     | Saves the shares, assets, directors and officers a Delaware corporation's state filing waits on |
-| `save_entity_election_details`      | Make changes     | Saves the answers a Form 8832 election waits on                                                 |
 | `request_contractor_tax_form`       | Make changes     | Emails a contractor a link to fill in their W-9 or W-8                                          |
 | `create_bookkeeping_books`          | Make changes     | Sets up the books for a company whose plan includes bookkeeping                                 |
 | `check_federal_tax_qualification`   | Make changes     | Checks whether we can prepare a company's federal return for a year, and saves the answer       |

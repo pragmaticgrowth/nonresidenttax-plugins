@@ -119,7 +119,7 @@ they approved it. Never ask for their password or a code in the chat.
   `update_company_member`, `set_email_preferences` (turns emails off, never
   on), `join_tax_year_waitlist`, `answer_bookkeeping_question`,
   `add_contractor`, `save_state_filing_details`,
-  `save_entity_election_details`, `check_federal_tax_qualification`,
+  `check_federal_tax_qualification`,
   `save_federal_tax_answers`, `save_onboarding_draft`,
   `request_contractor_tax_form`, `create_bookkeeping_books` and
   `start_included_federal_tax_filing`. Submitting and signing the federal

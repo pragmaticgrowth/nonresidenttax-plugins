@@ -1,7 +1,7 @@
 {
   "name": "nonresident-tax",
   "displayName": "Nonresident Tax",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Find US company formation and tax services for non-resident founders, check published prices and search guides. Sign in to check orders and plans. With permission, Claude can read your account and request changes. Switching companies, turning off emails and joining the tax year waitlist take effect immediately. Other changes need approval in your app. Claude never pays, signs or submits a filing.",
   "author": {
     "name": "Nonresident Tax",
